@@ -101,14 +101,14 @@ const menuItems = [
     category: "Waffle Cup",
     name: "Liege Waffle Cup",
     description: "Dilimlenmiş belçika waffle hamuru, seçeceğiniz çikolatalar, meyveler ve ekstra malzemeler ile hazırlanır.",
-    price: "180 TL",
+    price: "230 TL",
     image: "assets/trendyol-products/19382845_1780012272984.png"
   },
   {
     category: "Fondü",
     name: "Liege Special Fondü",
     description: "Orijinal belçika çikolatası, çilek ve muz hazırlanır.",
-    price: "150 TL",
+    price: "180 TL",
     image: "assets/trendyol-products/19379462_1780011016849.jpg"
   },
   {
@@ -122,21 +122,21 @@ const menuItems = [
     category: "Kahveler",
     name: "Espresso",
     description: "Çekirdek kahve ile hazırlanır.",
-    price: "80 TL",
+    price: "110 TL",
     image: "assets/trendyol-products/19382856_1780013776618.jpg"
   },
   {
     category: "Kahveler",
     name: "Americano",
     description: "Çekirdek kahve ile hazırlanır.",
-    price: "100 TL",
+    price: "150 TL",
     image: "assets/trendyol-products/19382850_1780013473752.jpg"
   },
   {
     category: "Kahveler",
     name: "Latte",
     description: "Çekirdek kahve ve süt ile hazırlanır.",
-    price: "130 TL",
+    price: "170 TL",
     image: "assets/trendyol-products/19382852_1780013557974.jpg"
   },
   {
@@ -150,21 +150,21 @@ const menuItems = [
     category: "Kahveler",
     name: "Flat White",
     description: "Çift shot (double) espresso üzerine köpüklü, kadifemsi sıcak sütün eklenmesiyle hazırlanır.",
-    price: "130 TL",
+    price: "170 TL",
     image: "assets/trendyol-products/19382858_1780013969688.jpg"
   },
   {
     category: "Kahveler",
     name: "Ice Americano",
     description: "Çekirdek kahve ve buz ile hazırlanır.",
-    price: "150 TL",
+    price: "180 TL",
     image: "assets/trendyol-products/19382860_1780014134751.jpg"
   },
   {
     category: "Kahveler",
     name: "Ice Latte",
     description: "Çekirdek kahve, buz ve süt ile hazırlanır.",
-    price: "150 TL",
+    price: "210 TL",
     image: "assets/trendyol-products/19382866_1780014309932.jpg"
   },
   {
@@ -199,7 +199,7 @@ const menuItems = [
     category: "Soğuk İçecekler",
     name: "Çilekli Smoothie",
     description: "Çilekli smoothie.",
-    price: "130 TL",
+    price: "150 TL",
     image: "assets/trendyol-products/19382875_1780014845825.jpg"
   },
   {
@@ -227,15 +227,22 @@ const menuItems = [
     category: "Soğuk İçecekler",
     name: "Limonata",
     description: "Ev yapımı limonata.",
-    price: "130 TL",
+    price: "150 TL",
     image: "assets/trendyol-products/19382884_1780015779057.jpg"
   },
   {
     category: "Soğuk İçecekler",
-    name: "Portakal",
+    name: "Portakal Suyu",
     description: "Taze sıkılmış portakal suyu.",
-    price: "180 TL",
+    price: "200 TL",
     image: "assets/trendyol-products/19382887_1780016005995.jpg"
+  },
+  {
+    category: "Soğuk İçecekler",
+    name: "Çilekli Frozen",
+    description: "Çilekli dondurma, süt ve buz ile hazırlanır.",
+    price: "150 TL",
+    image: "assets/cilekli-frozen_3621_1.webp"
   }
 ];
 
