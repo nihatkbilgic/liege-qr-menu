@@ -143,7 +143,7 @@ const menuItems = [
     category: "Kahveler",
     name: "Cappuccino",
     description: "Çekirdek kahve ve süt ile hazırlanır.",
-    price: "130 TL",
+    price: "170 TL",
     image: "assets/trendyol-products/19382854_1780013666815.jpg"
   },
   {
@@ -240,7 +240,7 @@ const menuItems = [
   {
     category: "Soğuk İçecekler",
     name: "Çilekli Frozen",
-    description: "Çilekli dondurma, süt ve buz ile hazırlanır.",
+    description: "Çilek, buz ve bal ile hazırlanır.",
     price: "150 TL",
     image: "assets/cilekli-frozen_3621_1.webp"
   }
