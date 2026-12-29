@@ -196,6 +196,27 @@ const menuItems = [
     image: "assets/tea-glass-pexels.jpg"
   },
   {
+    category: "İçecekler",
+    name: "Fanta",
+    description: "250 ml.",
+    price: "100 TL",
+    image: "assets/fanta.svg"
+  },
+  {
+    category: "İçecekler",
+    name: "Sprite",
+    description: "250 ml.",
+    price: "100 TL",
+    image: "assets/sprite.svg"
+  },
+  {
+    category: "İçecekler",
+    name: "Cola Zero",
+    description: "250 ml.",
+    price: "100 TL",
+    image: "assets/cola-zero.svg"
+  },
+  {
     category: "Soğuk İçecekler",
     name: "Çilekli Smoothie",
     description: "Çilekli smoothie.",
@@ -340,3 +361,16 @@ document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(it
 renderCategories();
 renderMenu();
 onScroll();
+
+const offer = document.querySelector("[data-offer]");
+document.querySelector("[data-offer-close]").addEventListener("click", () => offer.close());
+document.querySelector("[data-offer-view]").addEventListener("click", () => {
+  offer.close();
+  activeCategory = "Waffle Bowl";
+  searchInput.value = "";
+  renderCategories();
+  renderMenu();
+  const classic = [...menu.children].find((card) => card.querySelector("h3").textContent === "Liege Bowl Klasik Waffle");
+  classic?.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+offer.showModal();
