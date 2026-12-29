@@ -17,7 +17,7 @@ const menuItems = [
     category: "Waffle Bowl",
     name: "Liege Bowl Klasik Waffle",
     description: "Dilimlenmiş tereyağıyla hazırlanmış belçika waffle hamuruna muz, çilek, sütlü çikolata, beyaz çikolata, pirinç patlağı, yer fıstığı, damla çikolata ile hazırlanır.",
-    price: "340 TL",
+    price: "290 TL",
     image: "assets/trendyol-products/19359869_1779929884652.jpg"
   },
   {
@@ -200,21 +200,21 @@ const menuItems = [
     name: "Fanta",
     description: "250 ml.",
     price: "100 TL",
-    image: "assets/fanta.svg"
+    image: "assets/fanta.jpg"
   },
   {
     category: "İçecekler",
     name: "Sprite",
     description: "250 ml.",
     price: "100 TL",
-    image: "assets/sprite.svg"
+    image: "assets/sprite.webp"
   },
   {
     category: "İçecekler",
     name: "Cola Zero",
     description: "250 ml.",
     price: "100 TL",
-    image: "assets/cola-zero.svg"
+    image: "assets/cola-zero.webp"
   },
   {
     category: "Soğuk İçecekler",

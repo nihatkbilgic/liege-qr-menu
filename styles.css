@@ -460,6 +460,13 @@ h2 {
   object-fit: cover;
 }
 
+.menu-card img[src$="fanta.jpg"],
+.menu-card img[src$="sprite.webp"],
+.menu-card img[src$="cola-zero.webp"] {
+  object-fit: contain;
+  background: #f7f7f7;
+}
+
 .item-body {
   min-width: 0;
   display: grid;
